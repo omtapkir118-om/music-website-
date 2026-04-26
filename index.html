@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Music</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to bottom, #1db954, #121212);
+            color: white;
+        }
+
+        .header {
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .search {
+            width: 90%;
+            margin: 10px;
+            padding: 10px;
+            border-radius: 20px;
+            border: none;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .card {
+            background: #181818;
+            border-radius: 15px;
+            padding: 10px;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card p {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">🎵 My Music</div>
+
+<input type="text" class="search" placeholder="Search song...">
+
+<div class="container">
+
+    <!-- SONG 1 -->
+    <div class="card" onclick="openSong('song1.html')">
+        <img src="song1.jpg">
+        <p>Aari Aari</p>
+    </div>
+
+</div>
+
+<script>
+function openSong(page) {
+    window.location.href = page;
+}
+</script>
+
+</body>
+</html>
